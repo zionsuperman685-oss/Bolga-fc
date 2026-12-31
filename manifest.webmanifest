@@ -1,0 +1,18 @@
+{
+  "name": "Bolga United Club Manager",
+  "short_name": "Bolga Manager",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#101a2b",
+  "description": "Manage Bolga United in a realistic football club management game.",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
